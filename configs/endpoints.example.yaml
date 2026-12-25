@@ -1,0 +1,10 @@
+# Example OpenAI-compatible endpoint configuration
+endpoints:
+  - api_base: "${LLM_BASE_URL:-http://localhost:8000/v1}"
+    api_key: "${LLM_API_KEY:-EMPTY}"
+    model: "${LLM_MODEL:-openai/Qwen3.5-4B}"
+
+generation:
+  max_tokens: 32768
+  temperature: 1.0
+  top_p: 1.0
